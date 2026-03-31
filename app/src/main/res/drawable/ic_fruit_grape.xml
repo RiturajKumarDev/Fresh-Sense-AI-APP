@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+
+    <!-- Grape Bunch Base (circles as paths) -->
+    <path
+        android:fillColor="#9C27B0"
+        android:pathData="M20,20
+            m-3,0
+            a3,3 0 1,0 6,0
+            a3,3 0 1,0 -6,0" />
+    <path
+        android:fillColor="#8E24AA"
+        android:pathData="M15,25
+            m-3,0
+            a3,3 0 1,0 6,0
+            a3,3 0 1,0 -6,0" />
+    <path
+        android:fillColor="#7B1FA2"
+        android:pathData="M25,25
+            m-3,0
+            a3,3 0 1,0 6,0
+            a3,3 0 1,0 -6,0" />
+    <path
+        android:fillColor="#9C27B0"
+        android:pathData="M18,15
+            m-2.5,0
+            a2.5,2.5 0 1,0 5,0
+            a2.5,2.5 0 1,0 -5,0" />
+    <path
+        android:fillColor="#8E24AA"
+        android:pathData="M25,15
+            m-2.5,0
+            a2.5,2.5 0 1,0 5,0
+            a2.5,2.5 0 1,0 -5,0" />
+    <path
+        android:fillColor="#7B1FA2"
+        android:pathData="M13,18
+            m-2.5,0
+            a2.5,2.5 0 1,0 5,0
+            a2.5,2.5 0 1,0 -5,0" />
+
+    <!-- Grape Leaf -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M20,8 L23,10 L22,13 L18,13 L17,10 Z" />
+
+    <!-- Stem -->
+    <path
+        android:fillColor="#795548"
+        android:pathData="M20,8 L21,8 L21,10 L20,8 Z" />
+
+</vector>

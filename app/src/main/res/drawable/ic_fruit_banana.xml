@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+
+    <!-- Banana Body (Curved Shape) -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M25,10 Q30,15 28,22 Q26,28 20,30 Q14,28 12,22 Q10,15 15,10 Q18,8 22,9 Q24,9 25,10" />
+
+    <!-- Banana Shading/Texture -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M23,12 Q26,16 24,22 Q22,26 18,27 Q15,26 14,22 Q13,18 16,14 Q18,12 23,12" />
+
+    <!-- Banana Stem -->
+    <path
+        android:fillColor="#795548"
+        android:pathData="M23,9 L25,9 L25,12 L23,12 Z" />
+
+    <!-- Brown Spots (using path for circles) -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M20,20 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M25,16 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0" />
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M16,24 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0" />
+
+    <!-- Banana Tip -->
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M14,26 L16,28 L13,30 L11,28 Z" />
+
+</vector>

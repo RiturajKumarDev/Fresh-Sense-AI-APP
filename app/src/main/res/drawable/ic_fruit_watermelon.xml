@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+
+    <!-- Watermelon Slice (Green rind) -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M30,20 A10,10 0 0,1 20,30 L20,10 A10,10 0 0,1 30,20" />
+
+    <!-- Watermelon Pink Flesh -->
+    <path
+        android:fillColor="#FF4081"
+        android:pathData="M28,20 A8,8 0 0,1 20,28 L20,12 A8,8 0 0,1 28,20" />
+
+    <!-- Seeds (black circles as paths) -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M22,18
+            m-1,0
+            a1,1 0 1,0 2,0
+            a1,1 0 1,0 -2,0" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M24,22
+            m-1,0
+            a1,1 0 1,0 2,0
+            a1,1 0 1,0 -2,0" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M20,24
+            m-1,0
+            a1,1 0 1,0 2,0
+            a1,1 0 1,0 -2,0" />
+
+    <!-- White part of rind -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,16 L28,20 L26,24 L24,20 Z" />
+
+</vector>

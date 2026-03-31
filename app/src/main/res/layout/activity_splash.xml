@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/splash_gradient_background">
+
+    <!-- Floating Fruits Container -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Strawberry -->
+        <ImageView
+            android:id="@+id/fruitStrawberry"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginTop="50dp"
+            android:alpha="0.7"
+            android:contentDescription="@string/todo"
+            android:src="@drawable/ic_fruit_strawberry" />
+
+        <!-- Apple -->
+        <ImageView
+            android:id="@+id/fruitApple"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:layout_gravity="end"
+            android:layout_marginTop="80dp"
+            android:layout_marginEnd="40dp"
+            android:alpha="0.7"
+            android:contentDescription="@string/todo"
+            android:src="@drawable/ic_fruit_apple" />
+
+        <!-- Banana -->
+        <ImageView
+            android:id="@+id/fruitBanana"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="bottom"
+            android:layout_marginStart="60dp"
+            android:layout_marginBottom="100dp"
+            android:alpha="0.6"
+            android:contentDescription="@string/todo"
+            android:src="@drawable/ic_fruit_banana" />
+
+        <!-- Orange -->
+        <ImageView
+            android:id="@+id/fruitOrange"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_gravity="end"
+            android:layout_marginTop="150dp"
+            android:layout_marginEnd="80dp"
+            android:alpha="0.7"
+            android:contentDescription="@string/todo"
+            android:src="@drawable/ic_fruit_orange" />
+
+        <!-- Grape (simple circle bunch) -->
+        <ImageView
+            android:id="@+id/fruitGrape"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="50dp"
+            android:layout_marginBottom="150dp"
+            android:alpha="0.6"
+            android:contentDescription="@string/todo"
+            android:src="@drawable/ic_fruit_grape" />
+
+        <!-- Watermelon slice -->
+        <ImageView
+            android:id="@+id/fruitWatermelon"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:layout_gravity="bottom"
+            android:layout_marginStart="100dp"
+            android:layout_marginBottom="40dp"
+            android:alpha="0.6"
+            android:contentDescription="@string/todo"
+            android:src="@drawable/ic_fruit_watermelon" />
+    </FrameLayout>
+
+    <!-- Main Content Container -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:background="@drawable/splash_content_bg"
+        android:elevation="10dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:paddingHorizontal="40dp"
+        android:paddingVertical="30dp">
+
+        <!-- App Logo Container -->
+        <RelativeLayout
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_marginBottom="20dp">
+
+            <!-- Pulsing Circle Effect -->
+            <View
+                android:id="@+id/pulseCircle"
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:layout_centerInParent="true"
+                android:background="@drawable/pulse_circle_bg" />
+
+            <!-- Main Logo -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_centerInParent="true"
+                app:cardCornerRadius="500dp">
+
+                <ImageView
+                    android:id="@+id/logoIcon"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_centerInParent="true"
+                    android:contentDescription="@string/todo"
+                    android:src="@drawable/fresh_sense_ai_img" />
+            </androidx.cardview.widget.CardView>
+        </RelativeLayout>
+
+        <!-- App Name -->
+        <TextView
+            android:id="@+id/appName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:shadowColor="#40000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4"
+            android:text="@string/app_name"
+            android:textColor="#2E7D32"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <!-- App Tagline -->
+        <TextView
+            android:id="@+id/tagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:letterSpacing="0.05"
+            android:text="@string/ai_powered_freshness_detection"
+            android:textColor="#558B2F"
+            android:textSize="14sp" />
+
+        <!-- Sensor Animation Indicator -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <View
+                android:id="@+id/dot1"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_margin="4dp"
+                android:background="@drawable/dot_green" />
+
+            <View
+                android:id="@+id/dot2"
+                android:layout_width="12dp"
+                android:layout_height="12dp"
+                android:layout_margin="4dp"
+                android:background="@drawable/dot_green" />
+
+            <View
+                android:id="@+id/dot3"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_margin="4dp"
+                android:background="@drawable/dot_green" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Version Info at Bottom -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp"
+        android:text="@string/version_1_0_0"
+        android:textColor="#558B2F"
+        android:textSize="12sp" />
+</RelativeLayout>

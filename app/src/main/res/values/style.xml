@@ -1,0 +1,29 @@
+<resources>
+
+    <style name="ToolbarTitleStyle">
+        <item name="android:textSize">25sp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="BottomNavigationStyle" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="itemTextAppearanceActive">@style/BottomNavigationText.Active</item>
+        <item name="itemTextAppearanceInactive">@style/BottomNavigationText.Inactive</item>
+        <item name="itemRippleColor">#20FF9800</item>
+    </style>
+
+    <style name="BottomNavigationText" parent="TextAppearance.AppCompat" />
+
+    <style name="BottomNavigationText.Active">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/bottom_nav_color</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="BottomNavigationText.Inactive">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/bottom_nav_color</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+</resources>

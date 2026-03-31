@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+
+    <!-- Mango Body (Main Shape) -->
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M20,8 Q24,6 28,9 Q30,12 29,16 Q28,20 24,24 Q20,28 16,24 Q12,20 11,16 Q10,12 12,9 Q16,6 20,8" />
+
+    <!-- Mango Highlight (Lighter Area) -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M18,10 Q22,9 25,12 Q26,14 25,17 Q24,20 21,22 Q18,24 15,21 Q12,18 13,14 Q14,11 18,10" />
+
+    <!-- Mango Green Tip -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M24,6 L27,8 L26,11 L23,9 L24,6" />
+
+    <!-- Mango Stem -->
+    <path
+        android:fillColor="#795548"
+        android:pathData="M25,6 L27,7 L26,9 L24,8 L25,6" />
+
+    <!-- Mango Blush (Reddish Spot) -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M28,14 Q29,15 28,16 Q27,17 26,16 Q25,15 26,14 Q27,13 28,14" />
+
+    <!-- Texture Spots (Small dots) -->
+    <path
+        android:fillColor="#FF8C42"
+        android:pathData="M15,15 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+
+    <path
+        android:fillColor="#FF8C42"
+        android:pathData="M22,18 m-0.8,0 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0" />
+
+    <path
+        android:fillColor="#FF8C42"
+        android:pathData="M26,19 m-0.7,0 a0.7,0.7 0 1,0 1.4,0 a0.7,0.7 0 1,0 -1.4,0" />
+
+    <path
+        android:fillColor="#FF8C42"
+        android:pathData="M18,20 m-0.6,0 a0.6,0.6 0 1,0 1.2,0 a0.6,0.6 0 1,0 -1.2,0" />
+
+    <path
+        android:fillColor="#FF8C42"
+        android:pathData="M20,25 m-0.9,0 a0.9,0.9 0 1,0 1.8,0 a0.9,0.9 0 1,0 -1.8,0" />
+
+</vector>

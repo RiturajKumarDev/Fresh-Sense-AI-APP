@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+
+    <!-- Apple Body (Main) -->
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M20,12 Q25,10 28,14 Q30,18 28,22 Q25,28 20,28 Q15,28 12,22 Q10,18 12,14 Q15,10 20,12" />
+
+    <!-- Apple Highlight -->
+    <path
+        android:fillColor="#FF7043"
+        android:pathData="M18,15 Q20,13 22,15" />
+
+    <!-- Apple Leaf -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M24,10 Q27,7 30,9 Q28,12 25,13 Q23,12 24,10" />
+
+    <!-- Stem -->
+    <path
+        android:fillColor="#795548"
+        android:pathData="M20,9 L22,9 L22,12 L20,12 Z" />
+
+    <!-- Seed (using path instead of circle) -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M18,20 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M22,20 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+
+    <!-- Bite Mark -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M27,18 Q29,19 28,21 Q27,22 26,20 Q26,18 27,18" />
+
+</vector>

@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">Fresh Sense AI</string>
+    <string name="default_web_client_id">57144181190-744fjt6atdvtt1lmerrdk127dv75p7l5.apps.googleusercontent.com</string>
+    <string name="version_1_0_0">Version 1.0.0</string>
+    <string name="app_logo">App Logo</string>
+    <string name="decorative_fruit">Decorative Fruit</string>
+    <string name="ai_powered_freshness_detection">AI-Powered Freshness Detection</string>
+    <string name="todo">TODO</string>
+    <string name="home">Home</string>
+    <string name="carts">Carts</string>
+    <string name="profile">Profile</string>
+    <string name="notifications">Notifications</string>
+    <string name="scan">Scan</string>
+    <string name="history">History</string>
+
+    <string-array name="store_options">
+        <item>Room</item>
+        <item>Fridge</item>
+    </string-array>
+
+    <string-array name="days_passed_options">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+    </string-array>
+
+    <string-array name="fruit_names">
+        <item>Apple</item>
+        <item>Apricot</item>
+        <item>Avocado</item>
+        <item>Banana</item>
+        <item>Blackberry</item>
+        <item>Blueberry</item>
+        <item>Cherry</item>
+        <item>Coconut</item>
+        <item>Custard Apple</item>
+        <item>Date</item>
+        <item>Dragon Fruit</item>
+        <item>Elderberry</item>
+        <item>Fig</item>
+        <item>Grapes</item>
+        <item>Guava</item>
+        <item>Honeydew</item>
+        <item>Indian Fig</item>
+        <item>Jackfruit</item>
+        <item>Jamun</item>
+        <item>Kiwi</item>
+        <item>Lemon</item>
+        <item>Litchi</item>
+        <item>Mango</item>
+        <item>Muskmelon</item>
+        <item>Nectarine</item>
+        <item>Orange</item>
+        <item>Papaya</item>
+        <item>Peach</item>
+        <item>Pear</item>
+        <item>Pineapple</item>
+        <item>Plum</item>
+        <item>Pomegranate</item>
+        <item>Quince</item>
+        <item>Raspberry</item>
+        <item>Sapota</item>
+        <item>Strawberry</item>
+        <item>Tamarind</item>
+        <item>Ugli Fruit</item>
+        <item>Watermelon</item>
+    </string-array>
+</resources>

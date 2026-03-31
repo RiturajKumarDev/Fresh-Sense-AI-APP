@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M100,20 A80,80 0 1,1 100,180 A80,80 0 1,1 100,20" />
+
+    <!-- Fruit Bowl Shape -->
+    <path
+        android:fillColor="#E8E8E8"
+        android:pathData="M60,120 L140,120 Q150,150 100,150 Q50,150 60,120" />
+
+    <!-- Apple (Left) -->
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M70,80 Q85,70 95,80 Q105,90 95,105 Q85,120 70,105 Q55,90 70,80" />
+
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M88,72 L92,68 L95,70 L91,74 Z" />
+
+    <path
+        android:fillColor="#795548"
+        android:pathData="M90,70 L92,70 L92,72 L90,72 Z" />
+
+    <!-- Banana (Right) -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M130,85 Q140,90 135,100 Q130,110 120,108 Q110,106 115,95 Q120,82 130,85" />
+
+    <path
+        android:fillColor="#795548"
+        android:pathData="M132,83 L134,84 L133,86 L131,85 Z" />
+
+    <!-- Strawberry (Center) -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M100,95 Q105,92 108,95 Q110,98 108,103 Q105,108 100,107 Q95,108 92,103 Q90,98 92,95 Q95,92 100,95" />
+
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M97,98 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M101,101 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M104,96 m-0.8,0 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0" />
+
+    <!-- Orange (Bottom) -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M80,115 A10,10 0 1,0 100,115 A10,10 0 1,0 80,115" />
+
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M88,109 L92,106 L96,109 L92,112 Z" />
+
+    <!-- Grape Bunch (Side) -->
+    <path
+        android:fillColor="#9C27B0"
+        android:pathData="M45,95 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+
+    <path
+        android:fillColor="#8E24AA"
+        android:pathData="M38,100 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+
+    <path
+        android:fillColor="#7B1FA2"
+        android:pathData="M52,100 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+
+    <!-- Decorative Leaves -->
+    <path
+        android:fillColor="#8BC34A"
+        android:pathData="M25,70 L30,60 L35,65 L30,68 L25,70" />
+
+    <path
+        android:fillColor="#8BC34A"
+        android:pathData="M170,70 L175,60 L180,65 L175,68 L170,70" />
+
+    <!-- Camera Icon (to indicate photo) -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M150,40 L145,40 L143,37 L137,37 L135,40 L130,40 L130,55 L150,55 L150,40 Z" />
+
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M140,48 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+
+    <!-- Text: Tap to Add Photo -->
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M100,165 L100,170 L90,170 L90,165 L100,165" />
+
+</vector>

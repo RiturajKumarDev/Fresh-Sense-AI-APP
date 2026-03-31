@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "57144181190",
+    "firebase_url": "https://fresh-sense-ai-default-rtdb.firebaseio.com",
+    "project_id": "fresh-sense-ai",
+    "storage_bucket": "fresh-sense-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:57144181190:android:b3bc8c4c9dbec28388b2c7",
+        "android_client_info": {
+          "package_name": "com.rituraj.freshsenseai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "57144181190-744fjt6atdvtt1lmerrdk127dv75p7l5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.rituraj.freshsenseai",
+            "certificate_hash": "6e32a4bc5b89d39bd83b0033d2c84eec2ae0470a"
+          }
+        },
+        {
+          "client_id": "57144181190-l3cuup8q6km0rqbbv5gmm2lp3dipjmra.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3qbBfWEbv4JwK8Kfk1bCIYJTsjhSVla4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "57144181190-l3cuup8q6km0rqbbv5gmm2lp3dipjmra.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Top Left Corner -->
+    <item android:top="0dp" android:left="0dp" android:right="180dp" android:bottom="180dp">
+        <shape android:shape="rectangle">
+            <size android:width="20dp" android:height="20dp" />
+            <solid android:color="#00FFFFFF" />
+        </shape>
+    </item>
+    <item android:top="0dp" android:left="0dp" android:right="180dp" android:bottom="180dp">
+        <shape android:shape="rectangle">
+            <stroke android:width="4dp" android:color="#4CAF50" />
+            <size android:width="20dp" android:height="20dp" />
+            <solid android:color="#00FFFFFF" />
+        </shape>
+    </item>
+
+    <!-- Top Right Corner -->
+    <item android:top="0dp" android:left="180dp" android:right="0dp" android:bottom="180dp">
+        <shape android:shape="rectangle">
+            <size android:width="20dp" android:height="20dp" />
+            <solid android:color="#00FFFFFF" />
+        </shape>
+    </item>
+    <item android:top="0dp" android:left="180dp" android:right="0dp" android:bottom="180dp">
+        <shape android:shape="rectangle">
+            <stroke android:width="4dp" android:color="#4CAF50" />
+            <size android:width="20dp" android:height="20dp" />
+            <solid android:color="#00FFFFFF" />
+        </shape>
+    </item>
+
+    <!-- Bottom Left Corner -->
+    <item android:top="180dp" android:left="0dp" android:right="180dp" android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <size android:width="20dp" android:height="20dp" />
+            <solid android:color="#00FFFFFF" />
+        </shape>
+    </item>
+    <item android:top="180dp" android:left="0dp" android:right="180dp" android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <stroke android:width="4dp" android:color="#4CAF50" />
+            <size android:width="20dp" android:height="20dp" />
+            <solid android:color="#00FFFFFF" />
+        </shape>
+    </item>
+
+    <!-- Bottom Right Corner -->
+    <item android:top="180dp" android:left="180dp" android:right="0dp" android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <size android:width="20dp" android:height="20dp" />
+            <solid android:color="#00FFFFFF" />
+        </shape>
+    </item>
+    <item android:top="180dp" android:left="180dp" android:right="0dp" android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <stroke android:width="4dp" android:color="#4CAF50" />
+            <size android:width="20dp" android:height="20dp" />
+            <solid android:color="#00FFFFFF" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,17 @@
+<resources>
+    <!-- Base application theme -->
+    <style name="Theme.FreshSenseAi" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Customize your theme here -->
+        <item name="android:statusBarColor">@color/splash_gradient_start</item>
+        <item name="android:windowLightStatusBar">false
+        </item> <!-- For light status bar icons (false = white icons) -->
+    </style>
+
+    <!-- Splash screen theme -->
+    <style name="Theme.FreshSenseAi.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_gradient_background</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
