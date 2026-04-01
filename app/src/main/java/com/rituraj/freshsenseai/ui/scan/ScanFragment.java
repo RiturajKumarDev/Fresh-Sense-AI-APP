@@ -289,7 +289,7 @@ public class ScanFragment extends Fragment {
 
         // MQ-135 CO2
         float co2 = sensorData.getCo2();
-        tvCO2Value.setText(String.format("%.0f", co2));
+        tvCO2Value.setText(String.format("%.1f", co2));
         co2Progress.setProgress((int) co2);
 
         // DHT22 Temperature

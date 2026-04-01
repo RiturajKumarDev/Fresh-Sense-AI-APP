@@ -83,6 +83,7 @@
         android:layout_margin="20dp"
         android:clickable="true"
         android:contentDescription="@string/todo"
+        android:visibility="gone"
         app:backgroundTint="@color/splash_gradient_center"
         app:layout_constraintBottom_toTopOf="@+id/nav_view"
         app:layout_constraintEnd_toEndOf="parent"

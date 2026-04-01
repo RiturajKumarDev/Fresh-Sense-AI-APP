@@ -90,7 +90,8 @@ public class MainActivity extends AppCompatActivity {
     public boolean onOptionsItemSelected(MenuItem item) {
         int itemId = item.getItemId();
         if (itemId == R.id.top_notifications) {
-            Toast.makeText(this, "Notifications", Toast.LENGTH_SHORT).show();
+            BottomNavigationView navView = findViewById(R.id.nav_view);
+            navView.setSelectedItemId(R.id.navigation_history);
             return true;
         } else if (itemId == android.R.id.home) {
             if (user.getEmail().equalsIgnoreCase("riturajkumar1105@gmail.com"))

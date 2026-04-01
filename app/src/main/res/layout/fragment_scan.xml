@@ -111,14 +111,6 @@
                     </LinearLayout>
 
                     <!-- Fruit Selection -->
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginBottom="12dp"
-                        android:text="Select Fruit"
-                        android:textColor="#2C3E50"
-                        android:textSize="16sp"
-                        android:textStyle="bold" />
 
                     <!-- MQ-3 Ethanol Sensor -->
                     <TextView
@@ -259,7 +251,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginBottom="8dp"
-                        android:text="🌡️ DHT22 Environment Sensor"
+                        android:text="🌡️ DHT11 Environment Sensor"
                         android:textColor="#2C3E50"
                         android:textSize="16sp"
                         android:textStyle="bold" />
@@ -345,7 +337,8 @@
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:orientation="vertical"
-                            android:padding="12dp">
+                            android:padding="12dp"
+                            android:visibility="gone">
 
                             <TextView
                                 android:layout_width="wrap_content"

@@ -332,7 +332,6 @@ public class HomeFragment extends Fragment {
     }
 
     private void refreshData() {
-        tvTotalScans.setText(String.valueOf(recentScansList.size()));
         int total = 0;
         float sum = 0;
         for (ScanResult scanResult : recentScansList) {
@@ -345,11 +344,13 @@ public class HomeFragment extends Fragment {
         for (int i = 0; i <= avg; i++) {
             int finalI = i;
             handler.postDelayed(() -> {
+                tvTotalScans.setText(String.valueOf(recentScansList.size()));
                 tvFreshnessScore.setText(String.valueOf(finalI));
                 progressFreshness.setProgress(finalI);
             }, i * 50L);
             if (finalI == avg) {
                 handler.postDelayed(() -> {
+                    tvTotalScans.setText(String.valueOf(recentScansList.size()));
                     tvFreshnessScore.setText(String.valueOf(avg));
                     progressFreshness.setProgress(avg);
                 }, i * 50L);

@@ -137,7 +137,7 @@
                     android:padding="12dp">
 
                     <TextView
-                        android:id="@+id/tvTotalScans"
+                        android:id="@+id/tvProfileTotalScans"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="0"
@@ -177,10 +177,10 @@
                     android:padding="12dp">
 
                     <TextView
-                        android:id="@+id/tvAvgFreshness"
+                        android:id="@+id/tvProfileAvgFreshness"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="0%"
+                        android:text="0"
                         android:textColor="#FF9800"
                         android:textSize="28sp"
                         android:textStyle="bold" />
@@ -190,45 +190,6 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
                         android:text="Avg Freshness"
-                        android:textColor="#7F8C8D"
-                        android:textSize="11sp" />
-
-                </LinearLayout>
-
-            </androidx.cardview.widget.CardView>
-
-            <!-- Streak Card -->
-            <androidx.cardview.widget.CardView
-                android:id="@+id/cardStreak"
-                android:layout_width="0dp"
-                android:layout_height="100dp"
-                android:layout_marginStart="6dp"
-                android:layout_weight="1"
-                app:cardBackgroundColor="#FFFFFF"
-                app:cardCornerRadius="16dp"
-                app:cardElevation="2dp">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:gravity="center"
-                    android:orientation="vertical"
-                    android:padding="12dp">
-
-                    <TextView
-                        android:id="@+id/tvStreak"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="0"
-                        android:textColor="#2196F3"
-                        android:textSize="28sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="4dp"
-                        android:text="Day Streak"
                         android:textColor="#7F8C8D"
                         android:textSize="11sp" />
 
