@@ -95,6 +95,7 @@ public class ProfileFragment extends Fragment {
 
     private void setupData() {
         reference = database.getReference().child("Users").child(user.getUserId());
+        reference.keepSynced(true);
         reference.addListenerForSingleValueEvent(new ValueEventListener() {
             @Override
             public void onDataChange(@NonNull DataSnapshot snapshot) {

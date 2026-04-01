@@ -140,6 +140,10 @@ public class HomeFragment extends Fragment {
     }
 
     private void setupClickListeners() {
+        Animation slideUp = AnimationUtils.loadAnimation(getContext(), R.anim.slide_up);
+        cardQuickScan.startAnimation(slideUp);
+        cardHistory.startAnimation(slideUp);
+
         cardQuickScan.setOnClickListener((v) -> {
             v.startAnimation(AnimationUtils.loadAnimation(getContext(), R.anim.button_click));
             BottomNavigationView navView = requireActivity().findViewById(R.id.nav_view);
@@ -226,6 +230,7 @@ public class HomeFragment extends Fragment {
 
     private void setUserData() {
         reference = database.getReference().child("Users").child(userId);
+        reference.keepSynced(true);
         reference.addListenerForSingleValueEvent(new ValueEventListener() {
             @Override
             public void onDataChange(@NonNull DataSnapshot snapshot) {
@@ -248,6 +253,7 @@ public class HomeFragment extends Fragment {
     private void getRecentHistory() {
         recentScansList.clear();
         reference = database.getReference().child("ScanResults").child(userId);
+        reference.keepSynced(true);
         reference.limitToLast(5);
         reference.addChildEventListener(new ChildEventListener() {
             @Override
@@ -326,17 +332,29 @@ public class HomeFragment extends Fragment {
     }
 
     private void refreshData() {
-        int i = 0;
+        tvTotalScans.setText(String.valueOf(recentScansList.size()));
+        int total = 0;
         float sum = 0;
         for (ScanResult scanResult : recentScansList) {
-            i++;
+            total++;
             sum += scanResult.getFreshnessScore();
         }
-        int avg = (int) sum / i;
+        int avg = (int) sum / total;
 
-        tvFreshnessScore.setText(String.valueOf(avg));
-        progressFreshness.setProgress(avg);
-        tvTotalScans.setText(String.valueOf(i));
+        Handler handler = new Handler();
+        for (int i = 0; i <= avg; i++) {
+            int finalI = i;
+            handler.postDelayed(() -> {
+                tvFreshnessScore.setText(String.valueOf(finalI));
+                progressFreshness.setProgress(finalI);
+            }, i * 50L);
+            if (finalI == avg) {
+                handler.postDelayed(() -> {
+                    tvFreshnessScore.setText(String.valueOf(avg));
+                    progressFreshness.setProgress(avg);
+                }, i * 50L);
+            }
+        }
     }
 
     @Override

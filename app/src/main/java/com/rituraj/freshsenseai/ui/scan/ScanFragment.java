@@ -261,6 +261,7 @@ public class ScanFragment extends Fragment {
             return;
         }
         reference = database.getReference().child("SensorDevices").child(deviceId).child("Fruit");
+        reference.keepSynced(true);
         sensorDataListener = new ValueEventListener() {
             @Override
             public void onDataChange(@NonNull DataSnapshot snapshot) {

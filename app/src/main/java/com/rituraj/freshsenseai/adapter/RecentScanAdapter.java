@@ -1,5 +1,6 @@
 package com.rituraj.freshsenseai.adapter;
 
+import android.os.Handler;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -41,6 +42,23 @@ public class RecentScanAdapter extends RecyclerView.Adapter<RecentScanAdapter.Vi
     public void onBindViewHolder(@NonNull ViewHolder holder, int position) {
         ScanResult scan = scanResults.get(position);
 
+        // Set circular progress
+        int total = scan.getFreshnessScore();
+        Handler handler = new Handler();
+        for (int i = 0; i <= total; i++) {
+            int finalI = i;
+            handler.postDelayed(() -> {
+                holder.freshnessScore.setText(String.valueOf(finalI + "%"));
+                holder.scoreProgress.setProgress(finalI);
+            }, i * 50L);
+            if (finalI == total) {
+                handler.postDelayed(() -> {
+                    holder.freshnessScore.setText(String.valueOf(total + "%"));
+                    holder.scoreProgress.setProgress(total);
+                }, i * 50L);
+            }
+        }
+
         holder.fruitIcon.setImageResource(scan.getIconResId());
         if (scan.getFruitName().equalsIgnoreCase("Apple"))
             holder.fruitIcon.setImageResource(R.drawable.ic_fruit_apple); // Placeholder
@@ -53,12 +71,8 @@ public class RecentScanAdapter extends RecyclerView.Adapter<RecentScanAdapter.Vi
 
         holder.fruitName.setText(scan.getFruitName());
         holder.freshnessStatus.setText(scan.getStatus());
-        holder.freshnessScore.setText(scan.getFreshnessScore() + "%");
         holder.scanTime.setText(scan.getScanTime());
         holder.freshnessRemainingLife.setText(String.valueOf(scan.getRemainingLife() + " Days"));
-
-        // Set circular progress
-        holder.scoreProgress.setProgress(scan.getFreshnessScore());
 
         // Set color based on freshness
         int color;

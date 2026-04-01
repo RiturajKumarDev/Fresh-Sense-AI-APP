@@ -77,6 +77,7 @@ public class HistoryFragment extends Fragment {
 
     private void getHistoryData() {
         reference = database.getReference().child("ScanResults").child(userId);
+        reference.keepSynced(true);
         reference.addChildEventListener(new ChildEventListener() {
             @Override
             public void onChildAdded(@NonNull DataSnapshot snapshot, @Nullable String previousChildName) {
