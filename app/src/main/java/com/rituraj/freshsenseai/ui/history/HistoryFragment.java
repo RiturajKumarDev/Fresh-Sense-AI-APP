@@ -3,6 +3,8 @@ package com.rituraj.freshsenseai.ui.history;
 import androidx.lifecycle.ViewModelProvider;
 
 import android.app.AlertDialog;
+import android.content.Context;
+import android.content.SharedPreferences;
 import android.os.Bundle;
 
 import androidx.annotation.NonNull;
@@ -14,6 +16,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.LinearLayout;
 import android.widget.Toast;
 
 import com.google.firebase.auth.FirebaseAuth;
@@ -24,7 +27,9 @@ import com.google.firebase.database.DatabaseReference;
 import com.google.firebase.database.FirebaseDatabase;
 import com.rituraj.freshsenseai.R;
 import com.rituraj.freshsenseai.adapter.RecentScanAdapter;
+import com.rituraj.freshsenseai.model.LanguageModel;
 import com.rituraj.freshsenseai.model.ScanResult;
+import com.rituraj.freshsenseai.translationLanguage.LanguageManager;
 
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
@@ -41,6 +46,7 @@ public class HistoryFragment extends Fragment {
     private RecyclerView scanFruitHistoryRecycleView;
     private RecentScanAdapter recentScanAdapter;
     private List<ScanResult> recentScansList = new ArrayList<>();
+    private LinearLayout emptyStateLayout;
 
     public static HistoryFragment newInstance() {
         return new HistoryFragment();
@@ -51,6 +57,7 @@ public class HistoryFragment extends Fragment {
                              @Nullable Bundle savedInstanceState) {
         view = inflater.inflate(R.layout.fragment_history, container, false);
         fun();
+        translationViews(view);
         return view;
     }
 
@@ -73,6 +80,7 @@ public class HistoryFragment extends Fragment {
         auth = FirebaseAuth.getInstance();
         userId = auth.getCurrentUser().getUid();
         scanFruitHistoryRecycleView = view.findViewById(R.id.scanFruitHistoryRecycleView);
+        emptyStateLayout = view.findViewById(R.id.emptyStateLayout);
     }
 
     private void getHistoryData() {
@@ -84,6 +92,7 @@ public class HistoryFragment extends Fragment {
                 if (snapshot.exists()) {
                     ScanResult scanResult = snapshot.getValue(ScanResult.class);
                     if (scanResult != null) {
+                        emptyStateLayout.setVisibility(View.GONE);
                         scanResult.setScanResultId(snapshot.getKey());
                         recentScansList.add(0, scanResult);
                         recentScanAdapter.notifyDataSetChanged();
@@ -162,5 +171,16 @@ public class HistoryFragment extends Fragment {
         });
         builder.setNegativeButton("Not Now", (dialog, which) -> dialog.dismiss());
         builder.show();
+    }
+
+    private LanguageModel getSavedLanguage(Context context) {
+        SharedPreferences prefs = context.getSharedPreferences("app_prefs", Context.MODE_PRIVATE);
+        String name = prefs.getString("language_name", "English");
+        String code = prefs.getString("language_code", "en");
+        return new LanguageModel(name, code);
+    }
+
+    private void translationViews(View rootView) {
+        LanguageManager.init(getSavedLanguage(requireContext()).code, () -> LanguageManager.translateView(rootView));
     }
 }

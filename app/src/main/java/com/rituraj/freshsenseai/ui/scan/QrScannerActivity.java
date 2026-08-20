@@ -24,6 +24,8 @@ import com.google.mlkit.vision.codescanner.GmsBarcodeScannerOptions;
 import com.google.mlkit.vision.codescanner.GmsBarcodeScanning;
 import com.rituraj.freshsenseai.R;
 import com.rituraj.freshsenseai.model.LanguageModel;
+import com.rituraj.freshsenseai.translationLanguage.LanguageManager;
+import com.rituraj.freshsenseai.ui.scanResult.ScanResultActivity;
 
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
@@ -47,6 +49,7 @@ public class QrScannerActivity extends AppCompatActivity {
             return insets;
         });
         fun();
+        translationViews();
     }
 
     private void fun() {
@@ -82,30 +85,50 @@ public class QrScannerActivity extends AppCompatActivity {
     }
 
     private void startScan() {
+        if (scanner == null) {
+            Toast.makeText(this, "Scanner not initialized", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
         Task<Barcode> task = scanner.startScan();
+
         task.addOnSuccessListener(barcode -> {
             String value = barcode.getRawValue();
+
             if (value != null && !value.isEmpty()) {
                 resultCard.setVisibility(View.VISIBLE);
-                deviceId = extractDeviceId(value);
-                Toast.makeText(QrScannerActivity.this, deviceId, Toast.LENGTH_SHORT).show();
                 tvResult.setText(value);
+                deviceId = extractDeviceId(value);
             } else {
                 tvResult.setText("QR scanned, but value is empty");
+                Toast.makeText(this, "QR scanned but empty", Toast.LENGTH_SHORT).show();
             }
         });
 
-        task.addOnCanceledListener(() -> Toast.makeText(this, "Scan cancelled", Toast.LENGTH_SHORT).show());
+        task.addOnCanceledListener(() ->
+                Toast.makeText(this, "Scan cancelled", Toast.LENGTH_SHORT).show()
+        );
 
         task.addOnFailureListener(e -> {
-            String message = "Scan failed";
+            String message = "Scan failed: " + e.getMessage();
+
             if (e instanceof com.google.mlkit.common.MlKitException) {
-                com.google.mlkit.common.MlKitException ex = (com.google.mlkit.common.MlKitException) e;
-                if (ex.getErrorCode() == CommonStatusCodes.CANCELED) {
-                    message = "Scan cancelled";
-                }
+                com.google.mlkit.common.MlKitException ex =
+                        (com.google.mlkit.common.MlKitException) e;
+                message += " | Code: " + ex.getErrorCode();
             }
-            Toast.makeText(this, message, Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, message, Toast.LENGTH_LONG).show();
         });
+    }
+
+    private LanguageModel getSavedLanguage(Context context) {
+        SharedPreferences prefs = context.getSharedPreferences("app_prefs", Context.MODE_PRIVATE);
+        String name = prefs.getString("language_name", "English");
+        String code = prefs.getString("language_code", "en");
+        return new LanguageModel(name, code);
+    }
+
+    private void translationViews() {
+        LanguageManager.init(getSavedLanguage(QrScannerActivity.this).code, () -> LanguageManager.translateView(getWindow().getDecorView()));
     }
 }

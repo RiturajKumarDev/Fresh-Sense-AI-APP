@@ -24,6 +24,7 @@ import com.google.firebase.database.DataSnapshot;
 import com.google.firebase.database.DatabaseError;
 import com.google.firebase.database.DatabaseReference;
 import com.google.firebase.database.FirebaseDatabase;
+import com.google.firebase.database.Query;
 import com.google.firebase.database.ValueEventListener;
 import com.rituraj.freshsenseai.R;
 import com.rituraj.freshsenseai.adapter.RecentScanAdapter;
@@ -254,8 +255,8 @@ public class HomeFragment extends Fragment {
         recentScansList.clear();
         reference = database.getReference().child("ScanResults").child(userId);
         reference.keepSynced(true);
-        reference.limitToLast(5);
-        reference.addChildEventListener(new ChildEventListener() {
+        Query query = reference.limitToLast(5);
+        query.addChildEventListener(new ChildEventListener() {
             @Override
             public void onChildAdded(@NonNull DataSnapshot snapshot, @Nullable String previousChildName) {
                 if (snapshot.exists()) {

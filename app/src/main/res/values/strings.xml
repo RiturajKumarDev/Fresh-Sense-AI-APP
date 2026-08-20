@@ -39,43 +39,17 @@
 
     <string-array name="fruit_names">
         <item>Apple</item>
-        <item>Apricot</item>
-        <item>Avocado</item>
         <item>Banana</item>
-        <item>Blackberry</item>
-        <item>Blueberry</item>
-        <item>Cherry</item>
-        <item>Coconut</item>
-        <item>Custard Apple</item>
-        <item>Date</item>
-        <item>Dragon Fruit</item>
-        <item>Elderberry</item>
-        <item>Fig</item>
-        <item>Grapes</item>
-        <item>Guava</item>
-        <item>Honeydew</item>
-        <item>Indian Fig</item>
-        <item>Jackfruit</item>
-        <item>Jamun</item>
-        <item>Kiwi</item>
-        <item>Lemon</item>
-        <item>Litchi</item>
-        <item>Mango</item>
-        <item>Muskmelon</item>
-        <item>Nectarine</item>
-        <item>Orange</item>
-        <item>Papaya</item>
-        <item>Peach</item>
-        <item>Pear</item>
         <item>Pineapple</item>
-        <item>Plum</item>
-        <item>Pomegranate</item>
-        <item>Quince</item>
-        <item>Raspberry</item>
-        <item>Sapota</item>
-        <item>Strawberry</item>
-        <item>Tamarind</item>
-        <item>Ugli Fruit</item>
-        <item>Watermelon</item>
+        <item>Orange</item>
+        <item>Tomato</item>
+        <item>Garlic</item>
+    </string-array>
+    <string-array name="veg_names">
+        <item>Apple</item>
+        <item>Banana</item>
+        <item>Pineapple</item>
+        <item>Orange</item>
+        <item>Tomato</item>
     </string-array>
 </resources>

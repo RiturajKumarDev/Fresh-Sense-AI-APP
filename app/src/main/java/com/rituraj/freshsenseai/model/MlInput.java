@@ -5,6 +5,7 @@ public class MlInput {
     private String storageType, fruitName;
     private int daysPassed;
     private float colorScore, weight;
+    private float sulphides;
 
     public MlInput() {
     }
@@ -19,6 +20,15 @@ public class MlInput {
         this.daysPassed = daysPassed;
         this.colorScore = colorScore;
         this.weight = weight;
+    }
+
+    public MlInput(float ethanol, float sulphides, float co2, float temp, float humidity, String storageType, String fruitName, int daysPassed, float colorScore, float weight) {
+        this.ethanol = ethanol;
+        this.sulphides = sulphides;
+        this.co2 = co2;
+        this.temp = temp;
+        this.humidity = humidity;
+        this.storageType = storageType;
     }
 
     public float getEthanol() {
@@ -91,5 +101,13 @@ public class MlInput {
 
     public void setWeight(float weight) {
         this.weight = weight;
+    }
+
+    public float getSulphides() {
+        return sulphides;
+    }
+
+    public void setSulphides(float sulphides) {
+        this.sulphides = sulphides;
     }
 }

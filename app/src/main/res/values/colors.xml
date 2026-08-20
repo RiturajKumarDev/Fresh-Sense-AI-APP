@@ -23,4 +23,8 @@
     <color name="accent">#2196F3</color>
     <color name="gradient_start">#2196F3</color>
     <color name="gradient_end">#1976D2</color>
+
+    <color name="gray_50">#FAFAFA</color>
+    <color name="gray_500">#9E9E9E</color>
+    <color name="gray_600">#757575</color>
 </resources>

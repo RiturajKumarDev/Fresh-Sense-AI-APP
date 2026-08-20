@@ -254,6 +254,7 @@
                         android:id="@+id/switchNotifications"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        android:checked="true"
                         android:thumbTint="#4CAF50"
                         android:trackTint="#E0E0E0" />
 
@@ -375,7 +376,8 @@
                     android:focusable="true"
                     android:gravity="center_vertical"
                     android:orientation="horizontal"
-                    android:padding="16dp">
+                    android:padding="16dp"
+                    android:visibility="gone">
 
                     <ImageView
                         android:layout_width="24dp"

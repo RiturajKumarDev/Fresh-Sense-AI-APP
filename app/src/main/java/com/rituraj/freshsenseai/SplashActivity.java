@@ -43,10 +43,10 @@ public class SplashActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_splash);
-        try {
-            FirebaseDatabase.getInstance().setPersistenceEnabled(true);
-        } catch (Exception ignored) {
-        }
+//        try {
+//            FirebaseDatabase.getInstance().setPersistenceEnabled(true);
+//        } catch (Exception ignored) {
+//        }
         random = new Random();
         floatingFruits = new ArrayList<>();
 

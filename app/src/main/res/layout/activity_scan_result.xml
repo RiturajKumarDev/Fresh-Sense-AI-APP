@@ -244,6 +244,12 @@
                     </LinearLayout>
 
                     <!-- MQ-3 Ethanol -->
+                    <TextView
+                        android:id="@+id/tvfruitNature"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="UNKNOW" />
+
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -508,6 +514,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="16dp"
+                android:visibility="gone"
                 app:cardBackgroundColor="#E8F5E9"
                 app:cardCornerRadius="16dp"
                 app:cardElevation="2dp">

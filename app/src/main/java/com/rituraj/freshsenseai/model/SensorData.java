@@ -6,6 +6,8 @@ public class SensorData {
     private float humidity;
     private float mq135;
     private float temp;
+    private String fruitType;
+    private float sulphide, acetyleneIndex;
 
     public SensorData() {
     }
@@ -48,5 +50,29 @@ public class SensorData {
 
     public void setTemp(float temp) {
         this.temp = temp;
+    }
+
+    public String getFruitType() {
+        return fruitType;
+    }
+
+    public void setFruitType(String fruitType) {
+        this.fruitType = fruitType;
+    }
+
+    public float getSulphide() {
+        return sulphide;
+    }
+
+    public void setSulphide(float sulphides) {
+        this.sulphide = sulphides;
+    }
+
+    public float getAcetyleneIndex() {
+        return acetyleneIndex;
+    }
+
+    public void setAcetyleneIndex(float acetyleneIndex) {
+        this.acetyleneIndex = acetyleneIndex;
     }
 }

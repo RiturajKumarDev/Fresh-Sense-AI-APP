@@ -84,4 +84,12 @@ dependencies {
     // QR / Barcode
     implementation("com.journeyapps:zxing-android-embedded:4.3.0")
     implementation("com.google.zxing:core:3.5.2")
+
+    // Web3
+    // implementation("org.web3j:core:4.10.3")
+    // Lute
+//    implementation("com.algorand:algosdk:2.10.1")
+//    implementation("org.bouncycastle:bcprov-jdk15to18:1.70")
+    implementation("com.squareup.retrofit2:retrofit:2.9.0")
+    implementation("com.squareup.retrofit2:converter-gson:2.9.0")
 }

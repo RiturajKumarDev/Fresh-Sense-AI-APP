@@ -9,6 +9,8 @@ public class ScanResult {
     private float remainingLife;
     private int iconResId;
     private boolean isNew;
+    private String hash;
+    private String blockchainResult;
 
     public ScanResult() {
     }
@@ -94,5 +96,21 @@ public class ScanResult {
 
     public boolean isNew() {
         return isNew;
+    }
+
+    public String getHash() {
+        return hash;
+    }
+
+    public void setHash(String hash) {
+        this.hash = hash;
+    }
+
+    public String getBlockchainResult() {
+        return blockchainResult;
+    }
+
+    public void setBlockchainResult(String blockchainResult) {
+        this.blockchainResult = blockchainResult;
     }
 }
